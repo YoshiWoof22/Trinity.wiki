@@ -7,11 +7,11 @@
   * [`REC - Reave Envineering Core`](Reave-Engineering-Core)
 * [The Timeline](Timeline)
 * Notable Events
-  * [Battle of Merill's Gap](Merill's-Gap)
   * [Incident of Asteroid 47-B](Incident-of-Asteroid-47-B)
+  * [Battle of Merill's Gap](Merill's-Gap)
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
-  * [Raid of Lamda-04](Raid-of-Lambda-04)
-  * [Ambush at the Lunar Railgate](Ambush-at-the-Lunar-Railgate)
+  * [Raid of Lambda-04](Raid-of-Lambda-04)
+  * [The Railgate Incident](The-Railgate-Incident)
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
