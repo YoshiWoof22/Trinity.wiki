@@ -7,3 +7,4 @@ The Morgen opened fire on the Kraftstof, letting off a volley of HE torpedo's. T
 
 The Sky Mortar then decided that the best thing to do was go in for the kills rather than be a sitting torpedo target. The two ships enagaged, firing there Gatling turrets into each other. Eventually, a critical system on the Morgen was hit causing an explosion that knocked out the thrusters. The Morgen floated off toward Luna in a slow spin. The Sky Mortar was badly damaged. Unfortunately the black box was separated and somehow, the entire ship ended up being knocked out.
 
+After witnessing the incident, LKF promptly declared war on TFK. 
