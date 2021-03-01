@@ -15,7 +15,7 @@
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
-* ↱ Woof Engineering Corp. _(Link pending)_
+* ↱ [Woof Engineering Corp.](https://steamcommunity.com/id/YoshiWoof22/myworkshopfiles/?appid=244850)
 * ↱ [The First Kolony](https://steamcommunity.com/sharedfiles/filedetails/?id=2123157738)
 * ↱ [Reave Engineering Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2102650858)
 
