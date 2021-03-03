@@ -6,13 +6,13 @@
   * [`TFK - The First Kolony`](The-First-Kolony)
   * [`REC - Reave Envineering Core`](Reave-Engineering-Core)
 * [The Timeline](Timeline)
+* [Notable Vessels](Notable-vessels)
 * Notable Events
   * [Incident of Asteroid 47-B](Incident-of-Asteroid-47-B)
   * [Battle of Merill's Gap](Merill's-Gap)
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
   * [Raid of Lambda-04](Raid-of-Lambda-04)
   * [The Railgate Incident](The-Railgate-Incident)
-  * [Notable vessels](Notable-vessels)
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
