@@ -10,6 +10,7 @@
   * [Incident of Asteroid 47-B](Incident-of-Asteroid-47-B)
   * [Battle of Merill's Gap](Merill's-Gap)
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
+  * ↱ [Raid of Lambda-04](https://www.youtube.com/watch?v=Sahx3VXegG8)
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
