@@ -6,5 +6,5 @@ After TFK were established on Luna, a new, more advanced wave of pioneers began 
 
 Naturally this evolved into very light skirmishes at first. But over time TFK became bitter with LKF naval power in the area and LKF wanted Luna for themselves. REC and TFK allied, secretly at first, by sending each other ship blueprints and examples of their crafts (nanite & arrowhead). However, once exposed, the REC did not officially join the war until the LKF attack on the REC Terran fleet.
 
-Recently an entire fleet was sent against the REC in order to establish jump routes for a siege on Terra. The attack was a partial success, giving LKF limited access to Terran orbit.
+Recently an entire fleet was sent against the REC in order to establish jump routes for a siege on Terra. The attack was a partial success, weakening the REC home fleet.
 
