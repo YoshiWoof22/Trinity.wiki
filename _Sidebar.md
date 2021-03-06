@@ -6,7 +6,7 @@
   * [`REC` - Reave Engineering Core](Reave-Engineering-Core)
 * [The Timeline](Timeline) _{Article pending...}_
 * [Notable Vessels](Notable-vessels)
-* Notable Events
+* Notable Conflicts
   * [Incident of Asteroid 47-B](Incident-of-Asteroid-47-B)
   * [Battle of Merill's Gap](Merill's-Gap)
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
