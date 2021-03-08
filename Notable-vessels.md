@@ -53,7 +53,8 @@ This article contains all important ships from the Trinity lore, sorted by their
 * Faction: REC
 * Ship type: Nova class fleet carrier, Mk.2 variant
 * Status: Active
-* Description: The third of the Nova class to be built and enter service, the Cascade has seen the most action compared to her sister ships. A mere 2 weeks after entering service total war with LKF had started and she was pressed into frontline service. However, what makes the ship special isn't the ship itself but the fighter squadrons. Specifically, Tempest squadron. Whilst not using any one type of fighter specifically they have claimed dozens of LKF fighters and ships, including the Longbow class carrier "Carronade". Tempest squadron puts cobalt blue highlights on any fighters they use and are most famous for using the Comet class fighter-bomber due to its flexibility.
+* Description: 
+> The third of the Nova class to be built and enter service, the Cascade has seen the most action compared to her sister ships. A mere 2 weeks after entering service total war with LKF had started and she was pressed into frontline service. However, what makes the ship special isn't the ship itself but the fighter squadrons. Specifically, Tempest squadron. Whilst not using any one type of fighter specifically they have claimed dozens of LKF fighters and ships, including the Longbow class carrier "Carronade". Tempest squadron puts cobalt blue highlights on any fighters they use and are most famous for using the Comet class fighter-bomber due to its flexibility.
 
 
 
