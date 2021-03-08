@@ -68,4 +68,3 @@ For now, if you have any questions, don't hesitate to ask in `#general` on the L
 
 
 
-Reaver was here
