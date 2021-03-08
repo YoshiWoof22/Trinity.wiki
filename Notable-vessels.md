@@ -34,7 +34,7 @@ This article contains all important ships from the Trinity lore, sorted by their
 * Ship type: 'Beralter' light cruiser
 * Status: Destroyed
 * Description:
-> The Brutus was one of the Beralters present in the first major fleet conflict of the war. The battle of Merill's gap. The Brutus spearheaded the attack, directly taking on an LKF Starhammer class cruiser and forcing it to retreat. Upon arriving back at base the Brutus was duly christened. Becoming a symbol for the TFK's bravery and fierce warships. The sight of the Brutus on any battlefield, rallies troops and boosts confidence across the board. As well as bringing a sense of safety and immanent victory. Unfortunately as the war progressed TFK ships were out numbered, and the Brutus was knocked out in combat by a squad of Orion class LKF bombers. 
+> The Brutus was one of the Beralters present in the first major fleet conflict of the war. The battle of Merill's gap. The Brutus spearheaded the attack, directly taking on an LKF Starhammer class cruiser and forcing it to retreat. Upon arriving back at base the Brutus was duly christened. Becoming a symbol for the TFK's bravery and fierce warships. The sight of the Brutus on any battlefield, rallies troops and boosts confidence across the board. As well as bringing a sense of safety and imminent victory. Unfortunately, as the war progressed TFK ships were outnumbered, and the Brutus was knocked out in combat by a flight of Orion class LKF bombers. 
 
 ***
 
