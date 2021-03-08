@@ -61,7 +61,7 @@ This article contains all important ships from the Trinity lore, sorted by their
 
 ### RECS-Stanton
 * Faction: REC
-* Ship type: Stanton class battlecruiser, Mk.2 variant
+* Ship type: Stanton class battlecruiser, Mk.3 variant
 * Status: Active
 * Description: 
 > A behemoth of a ship, the Stanton is the flagship of the REC home fleet. Being built during the shaky peacetime prior to the Lunar War and going through multiple refits, the Stanton is by far one of the most powerful and capable ships in the system. No LKF ships can rival its size alone. 
