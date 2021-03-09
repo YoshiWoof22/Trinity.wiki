@@ -42,10 +42,10 @@ This article contains all important ships from the Trinity lore, sorted by their
 ## Woof Engineering Corp.
 ### Spark VTS1-01
 * Faction: WEC
-* Ship type: 'Spark' Shuttle Prototype
+* Ship type: 'Arc' Shuttle Prototype
 * Status: Retired
 * Description:
-> The WEC Spark-class shuttle carrying the designation _VT-001_ was the first prototype for a single-stage spacecraft designed to land on and take back off from the surface of _Mars_, and was successfully used by the WEC for the first ever crew transfer of _Mars Colony 01_. Whilst eventually being replaced by the commercial version of the Spark shuttle (designation: VT-S4), this prototype remained in use for many more crew transfer missions, and was retired after just over 3 years of service.
+> The WEC Arc-class shuttle carrying the designation _VT-01_ was the first prototype for a single-stage spacecraft designed to land on and take back off from the surface of _Mars_, and was successfully used by the WEC for the first ever crew transfer of _Mars Colony 01_. Whilst eventually being replaced by the commercial version of the Spark shuttle (designation: VT-S4), this prototype remained in use for many more crew transfer missions, and the commercial VT-S1 "Arc" Shuttles still occasionally remain in use.
 
 ***
 
