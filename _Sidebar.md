@@ -6,11 +6,13 @@
   * [`WEC` - Woof Engineering Corp.](Woof-Engineering-Corp)
 * [The Timeline](Timeline) _{Article pending...}_
 * [Notable Vessels](Notable-vessels)
-* Notable Conflicts
+* **Notable Conflicts**
   * [Incident of Asteroid 47-B](Incident-of-Asteroid-47-B)
   * [Battle of Merill's Gap](Merill's-Gap)
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
   * [Raid of Lambda-04](Raid-of-Lambda-04)
+  *   **The Siege of Terra**
+      * [Battle for REC Jump Point T-06](Battle-for-Jump-Point-T-06)
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
