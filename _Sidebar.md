@@ -12,7 +12,7 @@
   * [Battle for Refrina Station](Battle-for-Refrina-Station)
   * [Raid of Lambda-04](Raid-of-Lambda-04)
   *   **The Siege of Terra**
-      * [Battle for REC Jump Point T-06](Battle-for-Jump-Point-T-06)
+      * [Battle for Jump Point T-06](Battle-for-Jump-Point-T-06)
 
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
