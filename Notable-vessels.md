@@ -30,7 +30,7 @@ This article contains notable ships from the Trinity Lore, sorted by their relev
 
 ***
 
-### Brutus
+### TFK Brutus
 * Faction: TFK
 * Ship type: TFK 'Beralter' light cruiser
 * Status: Destroyed
