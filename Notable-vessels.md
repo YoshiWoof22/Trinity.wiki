@@ -39,7 +39,7 @@ This article contains notable ships from the Trinity Lore, sorted by their relev
 
 ***
 
-### Republics revenge
+### TFK Republics revenge
 * Faction: TFK
 * Ship type: Prototype Scythe class fighter
 * Status: Active
