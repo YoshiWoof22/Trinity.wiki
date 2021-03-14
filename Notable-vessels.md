@@ -39,6 +39,13 @@ This article contains notable ships from the Trinity Lore, sorted by their relev
 
 ***
 
+### Republics revenge
+* Faction: TFK
+* Ship type: Prototype Scythe class fighter
+* Status: Active
+* Description: 
+> The Prototype of a new fighter, designated the Scythe class. It's flown by an instructor from REC to help train TFK personnel to be on par with LKF forces. It's been in action since before REC was involved in the war, and the instructor has opted to remain with TFK forces to help them as much as he can despite REC being dragged into the conflict. 
+
 ## Woof Engineering Corp.
 ### WEC VTS1-01
 * Faction: WEC
