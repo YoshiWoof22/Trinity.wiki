@@ -2,7 +2,7 @@
 ## Description
 The **Raid of Lambda-04** is the name of an incident involving a TFK hit-and-run attack against the WEC's H2 processing plant **Lambda-04** on Europa, during which the facility was almost fully destroyed. This caused numerous fuel supply issues to arise within LKF fleets, and forced the WEC to join the Lunar War.
 * **Visual Aid:** [Space Engineers Cinematic - Raid of Lambda-04](https://www.youtube.com/watch?v=Sahx3VXegG8)
-* **↱ Other related article:** [WEC Wiki - Branch System - Aftermath: Raid of Lambda-04](https://github.com/YoshiWoof22/Trinity/wiki/Raid-of-Lambda-04)
+* **↱ Other related article:** [WEC Wiki - Branch System - Aftermath: Raid of Lambda-04](https://github.com/YoshiWoof22/WEC/wiki/WEC-Branch-System#13-aftermath-raid-of-lambda-04)
 
 ## Prologue
 With the REC busy defending Terra and TFK being forced to retreat from Luna, TFK was now looking for alternative means of weakening the LKF's grip on Luna.
