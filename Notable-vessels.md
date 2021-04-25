@@ -73,4 +73,13 @@ This article contains notable ships from the Trinity Lore, sorted by their relev
 * Description: 
 > A behemoth of a ship, the Stanton is the flagship of the REC home fleet. Being built during the shaky peacetime prior to the Lunar War and going through multiple refits, the Stanton is by far one of the most powerful and capable ships in the system. No LKF ships can rival its size alone. 
 
+***
+
+### RECS Diemos
+* Faction: REC
+* Ship type: REC 'Phobos' Experimental light cruiser
+* Status: Destroyed
+* Description: 
+> One of the few produced Phobos class light cruiser the Diemos's experimental drive suffered some sort of a malfunction when the ship was docking with a refueling vessel and suffered a catastrophic explosion. Following this incident all ships of the class had their drives removed and any further research of experimental drive systems has been postponed indefinitely.
+
 
