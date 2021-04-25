@@ -80,6 +80,5 @@ This article contains notable ships from the Trinity Lore, sorted by their relev
 * Ship type: REC 'Phobos' Experimental light cruiser
 * Status: Destroyed
 * Description: 
-> One of the few produced Phobos class light cruiser the Diemos's experimental drive suffered some sort of a malfunction when the ship was docking with a refueling vessel and suffered a catastrophic explosion. Following this incident all ships of the class had their drives removed and any further research of experimental drive systems has been postponed indefinitely.
-
+> One of the few produced Phobos class light cruisers, the Diemos's experimental drive suffered some sort of a malfunction when the ship was docking with a refuelling vessel and suffered a catastrophic explosion. Following this incident and a few other more minor ones REC scrapped the project and the remaining ships on the class. 
 
