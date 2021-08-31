@@ -24,5 +24,5 @@ The local LKF pilots scrambled to undock the **Ajax** and attempted to engage th
 ## The Aftermath
 With the WEC involuntarily being dragged into the Lunar War,  the **WEC's CEO** and **Board of Directors** declared a corporate state of emergency. It was almost unanimously agreed upon by all parties to quintuple the outdated **WEC Security Force**'s funding and seek cooperation with LKF forces to design vessels for a corporate defense fleet.
 
-Just a few weeks later, the WEC's first Risso-class patrol boats and Omura-class corvettes were being manufactured at shipyard facilities all around Mars & Europa.
+Just a few weeks later, the WEC's first Risso-class patrol boats and Omura-class corvettes were being manufactured at shipyard facilities all around Mars & Europa, with larger vessels being planned, should this war escalate further.
 ### The WEC was not going to let TFK get away with another attack like this.
