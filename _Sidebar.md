@@ -2,7 +2,7 @@
 * The Trinity Factions
   * [`LKF` - Lunar Kolony Fleet](Lunar-Kolony-Fleet)
   * [`TFK` - The First Kolony](The-First-Kolony)
-  * [`REC` - Reave Engineering Core](Reave-Engineering-Core)
+  * [`REC` - Republic Engineering Core](Republic-Engineering-Core)
   * [`WEC` - Woof Engineering Corp.](Woof-Engineering-Corp)
 * [The Timeline](Timeline) _{Article pending...}_
 * [Notable Vessels](Notable-vessels)
@@ -17,7 +17,7 @@
 ### Workshops
 * ↱ [Lunar Kolony Fleet](https://steamcommunity.com/workshop/filedetails/?id=2043872466)
 * ↱ [The First Kolony](https://steamcommunity.com/sharedfiles/filedetails/?id=2123157738)
-* ↱ [Reave Engineering Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2102650858)
+* ↱ [Republic Engineering Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2102650858)
 * ↱ [Woof Engineering Corp.](https://steamcommunity.com/id/YoshiWoof22/myworkshopfiles/?appid=244850)
 
 ### External Links
