@@ -1,4 +1,4 @@
-## The Rrepublic Engineering Core ##
+## The Republic Engineering Core ##
 
 ### Introduction ###
 The Republic Engineering Core (REC) currently serves as Terran Republic's government-funded military - protecting Terran space from piracy, and maintaining order, in exchange for relative autonomy, unrestricted access to the Terran asteroid belts, and continued funding from the Terran government. The REC currently controls the majority of space around Terra and its Asteroid Belt, with planetary bases on Terra and numerous other stations located in orbit.
